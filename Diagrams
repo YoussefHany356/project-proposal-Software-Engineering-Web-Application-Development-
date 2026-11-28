@@ -1,3 +1,0 @@
-OfficeHours is a web-based academic consultation and appointment booking platform designed to eliminate crowding and scheduling conflicts between university students and instructors. It allows instructors to publish and manage weekly available time slots while enabling students to search faculty members, book appointments with a visit reason, and track booking statuses safely with atomic concurrency protection against double booking
-
-
